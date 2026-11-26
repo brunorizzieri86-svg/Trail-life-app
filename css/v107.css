@@ -96,3 +96,10 @@ html body .tool-card.tl-com-selo>small,html body .tool-card.tl-com-selo>p{margin
 /* um tamanho só para todos os selos (padrão) */
 html body .tl-clique,html body .tl-clique.mini{padding:8px 14px;font-size:12px;letter-spacing:.08em;gap:7px}
 html body .tl-clique.mini:not(.claro){box-shadow:0 4px 0 #8f4024,0 6px 14px #0003}
+
+/* ---------- V10.7.3: aviso de termo atualizado ---------- */
+.tl-termo-novo{margin:0 0 14px;padding:14px 16px;border-radius:14px;background:#fff4dc;border:1px solid #e9b25a;color:#3a2e17}
+.tl-termo-novo b{display:block;font:800 15px/1.2 var(--av-titulo,system-ui);text-transform:uppercase;letter-spacing:.03em;color:#8a4b12}
+.tl-termo-novo small{display:block;margin-top:6px;color:#5a4a2c;line-height:1.4}
+.tl-termo-novo p{margin:10px 0 4px;font-weight:700}
+.tl-termo-novo ul{margin:0;padding-left:20px;line-height:1.45}

@@ -1,2 +1,2 @@
-/*! TRAIL LIFE 10.7.2 · © 2026 Bruno Rizzieri · Todos os direitos reservados · Lei 9.609/98 · TLSIG-6bqKOmYY-BR26 · build A4FFCD600B-261126 */
-'use strict';const APP_VERSION='10.7.2';const APP_NAME='TRAIL LIFE';const TL_VENDAS_WHATS='5511953525141';
+/*! TRAIL LIFE 10.7.3 · © 2026 Bruno Rizzieri · Todos os direitos reservados · Lei 9.609/98 · TLSIG-6bqKOmYY-BR26 · build 2C5DC32B12-261126 */
+'use strict';const APP_VERSION='10.7.3';const APP_NAME='TRAIL LIFE';const TL_VENDAS_WHATS='5511953525141';
