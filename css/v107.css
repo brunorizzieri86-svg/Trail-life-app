@@ -81,3 +81,18 @@ html.tl-bloq .tl-trancado{position:relative;opacity:.6}
 .tl-side-nav .tl-cadeado{top:50%;left:auto;right:12px;transform:translateY(-50%)}
 .tl-faixa-bloq{background:linear-gradient(100deg,#f3c3b0,#e08a68)}
 .tl-at-pro .tl-pw-preco span{color:#d9e6dc}
+
+/* ---------- V10.7.2: posição padrão do selo "Clique aqui / Saiba mais" ----------
+   Sempre sozinho na linha de baixo, alinhado à esquerda, com 14px de espaço do texto, em qualquer largura. */
+html body .tl-com-selo{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start;text-align:left}
+html body .tl-com-selo>.tl-clique,html body .tl-faixa-teste .tl-clique{display:flex!important;flex:0 0 auto;align-self:flex-start;width:max-content;max-width:100%;margin:14px 0 0!important;position:static!important;float:none!important;order:99}
+html body .tl-com-selo>.tl-clique.mini,html body .tl-faixa-teste .tl-clique.mini{margin-top:12px!important}
+html body .tool-card.tl-com-selo{justify-content:flex-start}
+html body .tool-card.tl-com-selo>.tl-clique{margin-top:auto!important}
+html body .tool-card.tl-com-selo>small,html body .tool-card.tl-com-selo>p{margin-bottom:14px}
+.tl-faixa-teste{align-items:flex-start}
+.tl-faixa-teste .tl-ft-ico{margin-top:2px}
+@media (max-width:420px){.tl-faixa-teste{flex-wrap:nowrap}}
+/* um tamanho só para todos os selos (padrão) */
+html body .tl-clique,html body .tl-clique.mini{padding:8px 14px;font-size:12px;letter-spacing:.08em;gap:7px}
+html body .tl-clique.mini:not(.claro){box-shadow:0 4px 0 #8f4024,0 6px 14px #0003}
