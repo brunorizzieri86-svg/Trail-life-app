@@ -1,0 +1,83 @@
+/* TRAIL LIFE V10.7.0: selos de ação, tour rápido, roteiro guiado, privacidade e contas a pagar */
+
+/* ---------- selo de ação nos cards clicáveis ---------- */
+.tl-clique{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:8px 15px;border-radius:999px;background:#c9673e;color:#fff;font:800 13px/1 var(--av-titulo,system-ui);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 4px 0 #8f4024,0 6px 14px #0004;width:max-content;max-width:100%;pointer-events:none;white-space:nowrap}
+.tl-clique i{font-style:normal;transition:transform .2s}
+.tl-clique.claro{background:#fff;color:#1f3a2d;box-shadow:0 3px 0 #d5c7b0,0 5px 12px #0002}
+.tl-clique.mini{margin-top:9px;padding:6px 11px;font-size:11px;box-shadow:0 3px 0 #8f4024}
+.tl-clique.mini.claro{box-shadow:0 3px 0 #d5c7b0}
+:is(button,a,[onclick]):hover>.tl-clique i,:is(button,a,[onclick]):focus-visible>.tl-clique i{transform:translateX(4px)}
+html body .guide-card{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left}
+html body .guide-card .tl-clique{animation:tlPulso 2.4s ease-in-out infinite}
+html body .guide-card[style*="height:128px"]{height:auto!important;min-height:150px}
+@keyframes tlPulso{0%,100%{box-shadow:0 4px 0 #8f4024,0 0 0 0 #c9673e99}50%{box-shadow:0 4px 0 #8f4024,0 0 0 9px #c9673e00}}
+@media (prefers-reduced-motion:reduce){html body .guide-card .tl-clique{animation:none}}
+
+/* ---------- tour rápido ---------- */
+#tl-tour{position:fixed;inset:0;z-index:2147483000}
+#tl-tour .tl-tour-luz{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px #07130ecc,0 0 0 3px #e9b25a;transition:all .28s ease;pointer-events:none}
+#tl-tour.centro .tl-tour-luz{left:50%!important;top:50%!important;width:0!important;height:0!important;box-shadow:0 0 0 9999px #07130ecc}
+#tl-tour .tl-tour-caixa{position:fixed;width:min(340px,calc(100vw - 24px));background:#fffdf8;color:#1d2b24;border-radius:18px;padding:18px 18px 14px;box-shadow:0 18px 50px #000a;transition:left .28s,top .28s}
+#tl-tour.centro .tl-tour-caixa{left:50%!important;top:50%!important;transform:translate(-50%,-50%);width:min(380px,calc(100vw - 32px))!important;text-align:center;padding:24px 22px 16px}
+#tl-tour .tl-tour-passo{display:block;color:#b85a32;font:800 11px/1 var(--av-titulo,system-ui);letter-spacing:.14em}
+#tl-tour h3{margin:7px 0 6px;font:italic 900 24px/1 var(--av-titulo,system-ui);text-transform:uppercase;color:#173426}
+#tl-tour p{margin:0;font-size:15px;line-height:1.45;color:#3b4a42}
+#tl-tour .tl-tour-pontos{display:flex;gap:6px;margin:14px 0 12px}
+#tl-tour.centro .tl-tour-pontos{justify-content:center}
+#tl-tour .tl-tour-pontos i{width:7px;height:7px;border-radius:9px;background:#d9cdb9;transition:all .2s}
+#tl-tour .tl-tour-pontos i.on{width:20px;background:#c9673e}
+#tl-tour .tl-tour-acoes{display:flex;align-items:center;gap:8px}
+#tl-tour .tl-tour-acoes>span{flex:1}
+#tl-tour .tl-tour-pular{background:none;border:0;color:#6b776f;font-weight:700;font-size:14px;padding:8px 4px;cursor:pointer;text-decoration:underline}
+#tl-tour .btn{min-height:40px}
+html.tl-tour-on .trail-tip{display:none}
+
+/* ---------- convite ao roteiro guiado ---------- */
+.tl-rg h2{margin:6px 0 8px}
+.tl-rg>p{color:#3b4a42;line-height:1.5}
+.tl-rg-lista{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px}
+.tl-rg-lista li{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid #e6dccb;border-radius:14px;background:#fffaf1}
+.tl-rg-lista li>span{flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#1f3a2d;color:#f3c77a;font:800 13px/1 var(--av-titulo,system-ui)}
+.tl-rg-lista li.ok>span{background:#2f7a4f;color:#fff}
+.tl-rg-lista b{display:block;font-size:15px}
+.tl-rg-lista small{display:block;color:#5d6b62;line-height:1.35;margin-top:2px}
+.tl-rg-dica{font-size:14px;background:#f4ecdd;border-radius:12px;padding:10px 12px}
+.tl-rg-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tl-rg-acoes .btn{flex:1 1 180px}
+
+/* ---------- Financeiro: esconder valores ---------- */
+.finance-hero{position:relative}
+.tl-olho{position:absolute;top:24px;right:16px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:999px;border:1px solid #ffffff55;background:#0b1d16b3;color:#fff;font:800 12px/1 var(--av-titulo,system-ui);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(4px)}
+.tl-olho[aria-pressed="true"]{background:#e9b25a;color:#1d2b24;border-color:#e9b25a}
+html.tl-privado .tl-valor{filter:blur(9px);user-select:none;-webkit-user-select:none}
+@media print{html.tl-privado .tl-valor{filter:none}}
+
+/* ---------- Financeiro: previsão / contas a pagar ---------- */
+.tl-pagar-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin:16px 2px 8px;padding-top:12px;border-top:1px dashed #dccfb9}
+.tl-pagar-head b{font:800 13px/1 var(--av-titulo,system-ui);letter-spacing:.1em;text-transform:uppercase;color:#a8451f}
+.tl-pagar-head.receber b{color:#1e5a3c}
+.tl-pagar-head small{color:#5d6b62}
+.tl-pagar .row{border-left:5px solid #c9673e}
+.tl-pagar .row.vencida{border-left-color:#a8451f;background:#fdf3ee}
+.tl-pagar-valor{color:#a8451f;white-space:nowrap}
+
+/* ---------- V10.7.1: aviso de fim do teste grátis ---------- */
+.tl-at-pro{margin:14px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123a2a,#1f5a3f);color:#fff}
+.tl-at-pro .small-heading{color:#f3c77a}
+.tl-at-pro .tl-pw-preco{margin:8px 0 4px}
+.tl-at-pro .tl-pw-preco b{color:#f3c77a}
+.tl-at-pro .tl-pw-lista{margin:8px 0 0;color:#eef5ef}
+.tl-faixa-teste{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 14px;padding:12px 14px;border:0;border-radius:16px;background:linear-gradient(100deg,#f6d79b,#e9b25a);color:#1d2b24;text-align:left;cursor:pointer;box-shadow:0 3px 0 #b98535,0 8px 18px #0002}
+.tl-faixa-teste .tl-ft-ico{font-size:26px}
+.tl-faixa-teste .tl-ft-txt{flex:1;min-width:0}
+.tl-faixa-teste b{display:block;font:800 16px/1.15 var(--av-titulo,system-ui);text-transform:uppercase;letter-spacing:.03em}
+.tl-faixa-teste small{display:block;margin-top:3px;color:#4a3b22}
+.tl-faixa-teste .tl-clique{margin-top:0;flex:0 0 auto}
+@media (max-width:420px){.tl-faixa-teste{flex-wrap:wrap}.tl-faixa-teste .tl-clique{margin-left:38px}}
+
+/* ---------- V10.7.1: app bloqueado sem assinatura ---------- */
+html.tl-bloq .tl-trancado{position:relative;opacity:.6}
+.tl-cadeado{position:absolute;top:2px;left:calc(50% + 6px);font-style:normal;font-size:11px;line-height:1;background:#fff;border-radius:99px;padding:3px;box-shadow:0 1px 3px #0006;opacity:1}
+.tl-side-nav .tl-cadeado{top:50%;left:auto;right:12px;transform:translateY(-50%)}
+.tl-faixa-bloq{background:linear-gradient(100deg,#f3c3b0,#e08a68)}
+.tl-at-pro .tl-pw-preco span{color:#d9e6dc}
