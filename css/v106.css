@@ -1,0 +1,55 @@
+/* TRAIL LIFE V.10.6.0 · termo de aceite, erros de campo e navegação */
+.toast{z-index:2147483600!important;max-width:calc(100vw - 32px);text-align:center;bottom:calc(22px + env(safe-area-inset-bottom))!important}
+
+/* Barra superior fixa em todas as telas */
+.top{position:sticky!important;top:0!important;z-index:20!important}
+.tl-back{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 12px 0 6px;margin-right:8px;border-radius:999px;border:1px solid #ffffff40;background:#ffffff14;color:inherit;font:700 13px/1 inherit;letter-spacing:.02em;cursor:pointer;flex:0 0 auto}
+.tl-back:active{transform:scale(.96)}
+.tl-back:focus-visible{outline:3px solid var(--sol,#dd9433);outline-offset:2px}
+.shell.tl-interna .top .official-header-logo{display:none}
+.shell.tl-interna .top > div{flex:1;min-width:0}
+.shell.tl-interna .top strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+@media (max-width:520px){.shell.tl-interna .top > .btn.tiny{display:none}.tl-back span{display:none}.tl-back{padding:0 8px;width:40px;justify-content:center}}
+
+/* Janelas de cadastro: topo fixo com Voltar + título, rodapé fixo com Salvar */
+.modal{position:relative}
+.tl-mbar{position:sticky;top:-23px;z-index:5;display:flex;align-items:center;gap:10px;margin:-23px -19px 14px;padding:10px 14px;background:var(--noite,#0a1d16);color:#fff;border-radius:20px 20px 0 0;box-shadow:0 4px 14px #0002}
+.tl-mbar b{font:800 15px/1.2 inherit;text-transform:uppercase;letter-spacing:.04em;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tl-mbar .tl-back{margin:0;border-color:#ffffff40;background:#ffffff14;color:#fff}
+@media (min-width:700px){.tl-mbar{top:-26px;margin:-26px -26px 16px}}
+h2.tl-h-na-barra{display:none}
+.modal footer.tl-mfoot{position:sticky;bottom:calc(-21px - env(safe-area-inset-bottom));z-index:4;margin:18px -19px calc(-21px - env(safe-area-inset-bottom));padding:12px 19px calc(12px + env(safe-area-inset-bottom));background:var(--creme,#fdfaf0);border-top:1px solid var(--line,#e2d7c3);box-shadow:0 -6px 16px #0000000f}
+.modal footer.tl-mfoot .btn:not(.ghost){flex:1}
+@media (min-width:700px){.modal footer.tl-mfoot{bottom:-26px;margin:18px -26px -26px;padding:12px 26px}.modal footer.tl-mfoot .btn:not(.ghost){flex:0 0 auto}}
+.tl-some{display:none!important}
+
+/* Erros e confirmação nos campos */
+.tl-campo-erro,input.tl-campo-erro,select.tl-campo-erro,textarea.tl-campo-erro{border-color:#c0392b!important;box-shadow:0 0 0 3px #c0392b22!important}
+.tl-campo-ok{border-color:#2e7d4f!important}
+.tl-erro-msg{display:block;margin-top:6px;color:#b3261e;font:700 13px/1.35 inherit;text-transform:none;letter-spacing:0}
+.tl-erro-msg::before{content:"⚠ "}
+.tl-ok-msg{display:block;margin-top:6px;color:#2e7d4f;font:700 13px/1.35 inherit;text-transform:none;letter-spacing:0}
+.auth-card .tl-erro-msg{background:#fdecea;border-radius:8px;padding:7px 10px}
+.tl-pw{position:relative;display:block}
+.tl-pw input{width:100%;padding-right:84px!important}
+.tl-olho{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--trilha,#c45b36);font:700 12px/1 inherit;text-transform:uppercase;letter-spacing:.04em;padding:8px;cursor:pointer}
+
+/* Termo de Uso e Ciência */
+html.tl-termo-aberto,html.tl-termo-aberto body{overflow:hidden}
+#tl-termo{position:fixed;inset:0;z-index:2147483500;background:#0a1d16e6;display:flex;align-items:center;justify-content:center;padding:16px}
+.tl-termo-caixa{background:var(--creme,#fdfaf0);color:var(--tinta,#13241c);width:min(640px,100%);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;box-shadow:0 20px 60px #0008;border-top:6px solid var(--trilha,#c45b36)}
+.tl-termo-topo{display:flex;align-items:center;gap:10px;padding:16px 20px;background:var(--noite,#0a1d16);color:#fff}
+.tl-termo-topo small{display:block;font:800 11px/1.2 inherit;letter-spacing:.14em;color:var(--sol-claro,#f2b65a)}
+.tl-termo-topo h2{margin:4px 0 0;font-size:22px;line-height:1.15;color:#fff}
+.tl-termo-corpo{overflow:auto;padding:6px 20px 16px;font-size:15px;line-height:1.55;-webkit-overflow-scrolling:touch}
+.tl-termo-corpo h3{margin:18px 0 4px;font-size:15px;color:var(--floresta,#0f4232);text-transform:none;letter-spacing:0}
+.tl-termo-corpo p{margin:0 0 6px}
+.tl-termo-intro{margin-top:12px!important;padding:10px 12px;border-radius:10px;background:var(--areia,#efe6d5);font-weight:600}
+.tl-termo-ref{margin-top:16px!important;font-size:12px;color:var(--cinza,#5d6b62)}
+.tl-termo-pe{padding:14px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line,#e2d7c3);background:#fff;display:flex;flex-direction:column;gap:12px}
+.tl-termo-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.4;font-weight:600;cursor:pointer;text-transform:none;letter-spacing:0}
+.tl-termo-check input{width:22px;height:22px;flex:0 0 22px;margin:0;accent-color:var(--trilha,#c45b36)}
+.tl-termo-btn{width:100%;min-height:48px}
+.tl-termo-btn:disabled{opacity:.45;cursor:not-allowed}
+.tl-termo-ok{margin:0;color:#2e7d4f;font-weight:700}
+@media (max-width:520px){#tl-termo{padding:0}.tl-termo-caixa{max-height:100dvh;height:100dvh;border-radius:0}}
